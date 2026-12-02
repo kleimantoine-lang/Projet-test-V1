@@ -1,0 +1,152 @@
+
+/* =========================
+   1. STYLE GENERAL
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    min-height: 100vh;
+}
+
+/* =========================
+   2. BARRE DE NAVIGATION
+========================= */
+
+nav {
+    background-color: #1f2937;
+    padding: 30px 20px;
+}
+
+nav h2 {
+    color: #60a5fa;
+    margin-top: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    padding: 14px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    color: #cbd5e1;
+    cursor: pointer;
+}
+
+nav li:hover {
+    background-color: #374151;
+    color: white;
+}
+
+/* =========================
+   3. CONTENU PRINCIPAL
+========================= */
+
+main {
+    padding: 40px;
+}
+
+header {
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: white;
+}
+
+header p {
+    color: #9ca3af;
+}
+
+/* =========================
+   4. CARTES STATISTIQUES
+========================= */
+
+main > section:first-of-type {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+main > section:first-of-type h2 {
+    grid-column: 1 / -1;
+}
+
+main > section:first-of-type div {
+    background-color: #7f318f;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+main > section:first-of-type div h3 {
+    color: #9ca3af;
+    font-size: 15px;
+}
+
+main > section:first-of-type div p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+/* =========================
+   5. OBJECTIFS ET TACHES
+========================= */
+
+main > section:not(:first-of-type) {
+    background-color: #1f2937;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+}
+
+main > section:not(:first-of-type) h2 {
+    font-size: 20px;
+}
+
+main > section:not(:first-of-type) li {
+    color: #cbd5e1;
+    padding: 8px 0;
+}
+
+/* =========================
+   6. VERSION MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    body {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        padding: 15px;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    main > section:first-of-type {
+        grid-template-columns: 1fr;
+    }
+}
