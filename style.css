@@ -9,7 +9,7 @@
 
 body {
     margin: 0;
-    background-color: #111827;
+    background-color: #172033;
     color: white;
     font-family: Arial, sans-serif;
 
@@ -87,7 +87,7 @@ main > section:first-of-type h2 {
 }
 
 main > section:first-of-type div {
-    background-color: #7f318f;
+    background-color: #8f3131;
     padding: 25px;
     border-radius: 20px;
 }
