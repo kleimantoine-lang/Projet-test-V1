@@ -6,92 +6,82 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MyProgress</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-<body>
-
-    <!-- Navigation -->
     <nav>
-        <h2>MyProgress</h2>
-
+        <h1>MyProgress</h1>
         <ul>
-            <li>Tableau de bord</li>
-            <li>Mes objectifs</li>
-            <li>Mes tâches</li>
-            <li>Mes statistiques</li>
+            <li><a href="#dashboard">Tableau de bord</a></li>
+            <li><a href="#objectifs">Mes objectifs</a></li>
+            <li><a href="#taches">Mes tâches</a></li>
+            <li><a href="#statistiques">Mes statistiques</a></li>
         </ul>
     </nav>
 
-    <!-- Contenu principal -->
     <main>
-
-        <header>
-            <h1>Bonjour et bienvenue !</h1>
-            <p>Voici le résumé de ta progression.</p>
+        <header id="dashboard" class="hero">
+            <p class="eyebrow">TON ESPACE PERSONNEL</p>
+            <h1>Bienvenue sur MyProgress</h1>
+            <p>Organise tes projets, avance à ton rythme et atteins tes objectifs.</p>
         </header>
 
-        <!-- Statistiques -->
-        <section>
-            <h2>Mes statistiques</h2>
+        <section id="statistiques">
+            <h2>Mon tableau de bord</h2>
 
-            <div>
-                <h3>Objectifs</h3>
-                <p>3</p>
+            <div class="stats-container">
+                <article class="stat-card">
+                    <h3>Objectifs créés</h3>
+                    <p id="total-goals">0</p>
+                </article>
+
+                <article class="stat-card">
+                    <h3>Objectifs terminés</h3>
+                    <p id="completed-goals">0</p>
+                </article>
+
+                <article class="stat-card">
+                    <h3>Progression moyenne</h3>
+                    <p id="average-progress">0%</p>
+                </article>
+
+                <article class="stat-card">
+                    <h3>Tâches restantes</h3>
+                    <p id="remaining-tasks">0</p>
+                </article>
             </div>
-
-            <div>
-                <h3>Tâches terminées</h3>
-                <p>12</p>
-            </div>
-
-            <div>
-                <h3>Progression</h3>
-                <p>65 %</p>
-            </div>
-
         </section>
 
-        <!-- Objectifs -->
-        <section>
+        <section id="objectifs">
             <h2>Mes objectifs</h2>
+            <p class="section-description">Définis tes objectifs et suis ton avancement.</p>
 
-            <ul>
-                <li>Apprendre HTML</li>
-                <li>Apprendre CSS</li>
-                <li>Apprendre JavaScript</li>
-            </ul>
+            <div class="form-container">
+                <input type="text" id="goal-input" placeholder="Nom de ton objectif...">
+                <input type="date" id="goal-date">
+                <button id="add-goal">Ajouter un objectif</button>
+            </div>
 
+            <ul id="goal-list" class="item-list"></ul>
         </section>
 
-        <!-- Tâches -->
-        <section>
-           
-<section>
-    <h2>Mes prochaines tâches</h2>
+        <section id="taches">
+            <h2>Mes tâches</h2>
+            <p class="section-description">Note les petites actions à accomplir.</p>
 
-    <input
-        type="text"
-        id="task-input"
-        placeholder="Écris une nouvelle tâche..."
-    >
+            <div class="form-container">
+                <input type="text" id="task-input" placeholder="Écris une nouvelle tâche...">
+                <button id="add-task">Ajouter une tâche</button>
+            </div>
 
-    <button id="add-task">
-        Ajouter
-    </button>
-
-    <ul id="task-list">
-        <li>Terminer mon tableau de bord</li>
-        <li>Apprendre les bases de JavaScript</li>
-        <li>Comprendre Git et GitHub</li>
-    </ul>
-
-</section>
-
+            <ul id="task-list" class="item-list"></ul>
         </section>
 
+        <footer>
+            <p>MyProgress — Chaque petit pas compte.</p>
+        </footer>
     </main>
-</body>
-<script src="script.js"></script>
+
 </body>
 </html>
